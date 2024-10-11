@@ -1,4 +1,4 @@
-Ici, on a besoin de faire des recherches en ligne, et de lire des fichiers .ics .
+Ici, on a besoin de faire des recherches en ligne, et de lire des fichiers calendriers .ics .
 
 Assurez vous alors d'avoir installé les bibliothèques 'requests' et 'ics' grâce à la commande :
 
